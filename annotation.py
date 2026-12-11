@@ -23,10 +23,7 @@ def create_csv(folder_name):
                 writer.writerow({'folder': folder, 'filename': filename, 'class': class_value})
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        print("Usage: python script.py <folder_name>")
-        sys.exit(1)
-
-    folder_name = "DataSet"
+    # Usage: python annotation.py [DataSet]
+    folder_name = sys.argv[1] if len(sys.argv) > 1 else "DataSet"
     create_csv(folder_name)
     print("CSV file created successfully.")

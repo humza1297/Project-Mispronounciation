@@ -1,15 +1,12 @@
-tensorflow
-librosa
-pandas
-tqdm
-sklearn
+# Python 3.10-3.12
+tensorflow>=2.15,<2.19
+tensorflow-hub>=0.16
+setuptools<81        # tensorflow-hub still imports pkg_resources
+librosa>=0.10
+av>=12               # decodes .m4a with bundled ffmpeg; no system ffmpeg needed
 numpy
+pandas
+scikit-learn
 matplotlib
-ipython
-to install write
-pip install (place the name here)
-e.g.
-pip install librosa
-
-Link to install the codecs
-https://phoenixnap.com/kb/ffmpeg-windows
+tqdm
+jupyter
