@@ -69,6 +69,15 @@ jupyter nbconvert --to notebook --execute --inplace yamnet_transfer_learning.ipy
 - On CPU, a first run takes about 20 minutes per notebook (mostly decoding and feature extraction).
 - The MFCC results are deterministic. The YAMNet head can vary in the second decimal between CPU runs.
 
+## Project history
+- **The 2024 model is the MFCC + Keras dense network** in `Mispronunciation_Detection.ipynb`, trained on a Colab T4
+  GPU. It is the only model built during the original project.
+- **YAMNet was not part of the 2024 work.** `yamnet_transfer_learning.ipynb` was added in December 2026 as a
+  comparison, and it does not beat the MFCC baseline.
+- **No on-device export:** this repo contains no TFLite or mobile export.
+- **Headline result: F1 0.78 on mispronounced clips (session-grouped cross-validation).** The 0.94 F1 from the
+  original random split is inflated by session overlap and should not be quoted.
+
 ## Changelog
 - **2024-03:** original MFCC + dense notebook and dataset.
 - **2026-12:**
